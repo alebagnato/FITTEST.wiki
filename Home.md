@@ -1,16 +1,16 @@
 Welcome to the FITTEST wiki!
 
 #FITTEST Project's Software Home 
-
+*******
 FITTEST is an FP7 European research project no 257574 on Future Internet Testing, carried out in 2011 - 2013. This site is the home of the tools that together consitute the FITTEST Testing Tool Suite. The open source tools can be downloaded from here, the other proprtietary tools will be linked to the web of the owning company.
 
 The FITTEST Testing Tool Suite consists of tools for:
 
-  # Continuous Testing - The FITTEST Integrated Testing Environment (ITE)
-  # Regression Testing - The Change Sensitivity Test Prioritization (CSTP)
-  # Graphical User Interface Testing - The Rogue User Testing tool (RU)
-  # Combinatorial Testing - (The CTE Profesional of B&M, CTD/Focus of IBM, and HHSA of UCL)
-  # Concurrency Testing - Contest of IBM
+  * Continuous Testing - The FITTEST Integrated Testing Environment (ITE)
+  * Regression Testing - The Change Sensitivity Test Prioritization (CSTP)
+  * Graphical User Interface Testing - The Rogue User Testing tool (RU)
+  * Combinatorial Testing - (The CTE Profesional of B&M, CTD/Focus of IBM, and HHSA of UCL)
+  * Concurrency Testing - Contest of IBM
 
 The Project's Publications and other material can be found [http://crest.cs.ucl.ac.uk/fittest/ here]
 
