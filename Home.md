@@ -1,7 +1,6 @@
 Welcome to the FITTEST wiki!
-#sidebar 
 
-=FITTEST Project's Software Home=
+#FITTEST Project's Software Home 
 
 FITTEST is an FP7 European research project no 257574 on Future Internet Testing, carried out in 2011 - 2013. This site is the home of the tools that together consitute the FITTEST Testing Tool Suite. The open source tools can be downloaded from here, the other proprtietary tools will be linked to the web of the owning company.
 
@@ -16,11 +15,11 @@ The FITTEST Testing Tool Suite consists of tools for:
 The Project's Publications and other material can be found [http://crest.cs.ucl.ac.uk/fittest/ here]
 
 
-== 1. Continuous Testing: the FITTEST Integrated Testing Environment (ITE) ==
+#1. Continuous Testing: the FITTEST Integrated Testing Environment (ITE)  
 
 The [FittestIte FITTEST Integrated Testing Environment] (ITE) for Continuous Testing is delivred as an integrated whole. Hoewever, individual componentes that make up the solution can be downloaded, installed and used separately.
 
-=== Tools and Libraries ===
+## Tools and Libraries 
 
 These are ITE components and other tools and libraries that we also provide individually. e.g. for usage in other tool.
 
@@ -46,26 +45,26 @@ These are ITE components and other tools and libraries that we also provide indi
 || _EFSM-based_ || [Logs2EFSM Logs2EFSM] (tool to infer extended FSM) ||
 || || [Efsm2Selenium EFSM2Selenium] (tool to generate Selenium tests from extended FSM) ||
 
-== 2. Regression Testing - The Change Sensitivity Test Prioritization (CSTP)==
+## 2. Regression Testing - The Change Sensitivity Test Prioritization (CSTP)==
 
 Audit testing of Future Internet services differs from traditional regression testing because the testing budget is typically much more limited (only a very small subset of the regression test suite can be executed) and because the kind of changes that are expected in the service composition is known and quite specific. In fact, audit testing is used to check the proper functioning of a service composition when some external services change. Some adaptations of the service composition that are required to make the composition work are trivially detected at the syntactical level, by the compiler which will immediately report any interface change that needs adaptation on the composition side. It is only those semantic changes that do not affect the service API description (for example WSDL) that may go undetected and require audit testing. The FITTEST approach to test case prioritization for audit testing of services, called *Change Sensitivity Test Prioritization* (CSTP), is based on the idea that the most important test cases are those that can detect mutations of the service responses, when such mutations affect the semantics, while leaving the WSDL syntax unchanged.
 
 
 Read more about the [CSTP Change Sensitivity Test Prioritization (CSTP)].
 
-== 3. GUI Testing - The Rogue User Testing tool (RU)==
+## 3. GUI Testing - The Rogue User Testing tool (RU)==
 
 Modern Graphical User Interfaces (GUIs) are large, complex and difficult to access programmatically which poses great challenges for their testability. The Rogue User is a technique that allows completely unattended testing of large and complex gui-based SUTs.
 
 Read more about the [Rogue Rogue user].
 
 
-== 4. Combinatorial Testing ==
+## 4. Combinatorial Testing ==
 
 Combinatorial testing can be a very efficient and effective strategy for testing software systems. Given a System Under Test (SUT) with k parameters, t-way combinatorial testing requires all combinations of values of t (out of k) parameters be covered at least once, where t is usually a small integer. Consequently, if the test parameters are modeled properly, all faults caused by interactions involving no more than t parameters will be detected.
 
 
-=== The CTE XL Profesional of B&M ===
+## The CTE XL Profesional of B&M ===
 
 The Classification Tree Editor (CTE) is a software tool for test design. It implements the Classification Tree Method presented by Grimm and Grochtmann. 
 
@@ -79,13 +78,13 @@ Cartesian product based methodology and technology that assist in defining a com
 
 Read more about the [CTD IBM FOCUS CTD].
 
-=== HHSA of UCL===
+## HHSA of UCL===
 
 The HHSA hyperheuristic algorithm is a promising way to relocate CIT design intelligence from human to machine. It learns CIT strategies and provides a single generalist approach. 
 
 Read more about the [HHSA UCL HHSA algorithm].
 
-== 5. Concurrency Testing - Contest of IBM==
+## 5. Concurrency Testing - Contest of IBM==
 
 
 Read more about the [ConTest IBM Concurrency Testing].
@@ -93,9 +92,9 @@ Read more about the [ConTest IBM Concurrency Testing].
 
 
 
-== Credits ==
+## Credits ==
 
-_Participating partners:_ 
+#Participating partners: 
 [http://www.upv.es/index-en.html Universidad Politecnica De Valencia],
 [http://www.ucl.ac.uk/ University College London],
 [http://www.berner-mattner.com/en/berner-mattner-home/company/index.html Berner & Mattner Systemtechnik],
